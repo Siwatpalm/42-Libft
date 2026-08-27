@@ -3,18 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isascii.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: srananun <srananun@student.42bangkok.co    +#+  +:+       +#+        */
+/*   By: srananun <srananun@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/25 15:22:43 by srananun          #+#    #+#             */
-/*   Updated: 2026/08/25 15:26:47 by srananun         ###   ########.fr       */
+/*   Updated: 2026/08/27 12:33:35 by srananun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 int	ft_isascii(int c)
 {
-	if (c == 0)
+	if (c >= 0 && c <= 127)
 		return (1);
-	if (c > 0 && c <= 127)
-		return (c);
 	return (0);
 }

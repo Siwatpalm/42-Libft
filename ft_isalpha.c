@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isalpha.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: srananun <srananun@student.42bangkok.co    +#+  +:+       +#+        */
+/*   By: srananun <srananun@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/25 14:59:12 by srananun          #+#    #+#             */
-/*   Updated: 2026/08/25 15:07:40 by srananun         ###   ########.fr       */
+/*   Updated: 2026/08/27 12:33:19 by srananun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 int	ft_isalpha(int c)
 {
-	if ((c >= "65" && c <= "90") || (c >= "97" && c <= "122"))
-		return (c);
+	if ((c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z'))
+		return (1);
 	return (0);
 }

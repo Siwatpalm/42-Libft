@@ -3,15 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_tolower.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: srananun <srananun@student.42bangkok.co    +#+  +:+       +#+        */
+/*   By: srananun <srananun@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/25 15:48:52 by srananun          #+#    #+#             */
-/*   Updated: 2026/08/26 11:18:29 by srananun         ###   ########.fr       */
+/*   Updated: 2026/08/27 12:36:06 by srananun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 int	ft_tolower(int c)
 {
-	if (c >= 65 && c <= 90)
+	if (c >= 'A' && c <= 'Z')
 		return (c + 32);
+	return (c);
 }

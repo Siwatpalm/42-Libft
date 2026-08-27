@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlcat.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: srananun <srananun@student.42bangkok.co    +#+  +:+       +#+        */
+/*   By: srananun <srananun@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/26 12:35:03 by srananun          #+#    #+#             */
-/*   Updated: 2026/08/26 13:09:14 by srananun         ###   ########.fr       */
+/*   Updated: 2026/08/27 12:35:04 by srananun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,16 +14,17 @@
 
 size_t	ft_strlcat(char *dst, const char *src, size_t dstsize)
 {
-	int	i;
-	int	j;
-	int	dstlen;
-	int	srclen;
+	size_t	i;
+	size_t	j;
+	size_t	dstlen;
+	size_t	srclen;
 
 	dstlen = ft_strlen(dst);
 	srclen = ft_strlen(src);
 	if (dstsize <= dstlen)
 		return (dstsize + srclen);
 	i = dstlen;
+	j = 0;
 	while ((i + j) < (dstsize - 1) && src[j] != '\0')
 	{
 		dst[i + j] = src[j];
