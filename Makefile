@@ -3,24 +3,25 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: srananun <srananun@student.42bangkok.co    +#+  +:+       +#+         #
+#    By: srananun <srananun@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/08/25 13:48:51 by srananun          #+#    #+#              #
-#    Updated: 2026/08/26 13:09:41 by srananun         ###   ########.fr        #
+#    Updated: 2026/08/27 12:17:57 by srananun         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
 NAME = libft.a
-SRC = ft_isalpha \
-ft_isdigit \
-ft_isalnum \
-ft_isascii \
-ft_isprint \
-ft_toupper \
-ft_tolower \
-ft_strlen \
-ft_strlcpy \
-ft_strlcat \
+SRC = ft_isalpha.c \
+	ft_isdigit.c \
+	ft_isalnum.c \
+	ft_isascii.c \
+	ft_isprint.c \
+	ft_toupper.c \
+	ft_tolower.c \
+	ft_strlen.c \
+	ft_strlcpy.c \
+	ft_strlcat.c \
+	ft_memset.c
 
 OBJ = $(SRC:.c=.o)
 
