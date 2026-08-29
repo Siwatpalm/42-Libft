@@ -6,7 +6,7 @@
 /*   By: srananun <srananun@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/26 11:11:06 by srananun          #+#    #+#             */
-/*   Updated: 2026/08/27 12:35:35 by srananun         ###   ########.fr       */
+/*   Updated: 2026/08/28 12:00:59 by srananun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ size_t	ft_strlen(const char *str)
 	size_t	i;
 
 	i = 0;
-	while (str[i])
+	while (str[i] != '\0')
 		i++;
 	return (i);
 }

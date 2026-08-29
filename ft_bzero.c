@@ -6,7 +6,7 @@
 /*   By: srananun <srananun@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/27 12:47:31 by srananun          #+#    #+#             */
-/*   Updated: 2026/08/27 13:28:36 by srananun         ###   ########.fr       */
+/*   Updated: 2026/08/28 12:44:08 by srananun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,14 +14,5 @@
 
 void	ft_bzero(void *s, size_t n)
 {
-	char	*p;
-	size_t	i;
-
-	i = 0;
-	p = (char *)s;
-	while (i < n)
-	{
-		p[i] = 0;
-		i++;
-	}
+	ft_memset(s, '\0', n);
 }

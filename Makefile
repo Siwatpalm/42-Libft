@@ -6,7 +6,7 @@
 #    By: srananun <srananun@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/08/27 12:23:23 by srananun          #+#    #+#              #
-#    Updated: 2026/08/27 12:23:37 by srananun         ###   ########.fr        #
+#    Updated: 2026/08/29 15:02:26 by srananun         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -21,7 +21,12 @@ SRC = ft_isalpha.c \
 	ft_strlen.c \
 	ft_strlcpy.c \
 	ft_strlcat.c \
-	ft_memset.c
+	ft_memset.c \
+	ft_bzero.c \
+	ft_memcpy.c \
+	ft_memmove.c \
+	ft_strchr.c \
+	ft_strrchr.c \
 
 OBJ = $(SRC:.c=.o)
 
@@ -43,7 +48,7 @@ clean:
 fclean: clean
 	rm -f $(NAME)
 
-re:fclean all
+re: fclean all
 
-.PHONY:all clean fclean re
+.PHONY: all clean fclean re
 #.PHONY tell it is a command not the filename

@@ -6,7 +6,7 @@
 /*   By: srananun <srananun@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/26 12:35:03 by srananun          #+#    #+#             */
-/*   Updated: 2026/08/27 12:35:04 by srananun         ###   ########.fr       */
+/*   Updated: 2026/08/28 16:08:47 by srananun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,22 +14,19 @@
 
 size_t	ft_strlcat(char *dst, const char *src, size_t dstsize)
 {
-	size_t	i;
-	size_t	j;
-	size_t	dstlen;
-	size_t	srclen;
+	size_t	c;
+	size_t	d;
 
-	dstlen = ft_strlen(dst);
-	srclen = ft_strlen(src);
-	if (dstsize <= dstlen)
-		return (dstsize + srclen);
-	i = dstlen;
-	j = 0;
-	while ((i + j) < (dstsize - 1) && src[j] != '\0')
+	if (dstsize <= ft_strlen(dst))
+		return (dstsize + ft_strlen(src));
+	c = ft_strlen(dst);
+	d = 0;
+	while (src[d] != '\0' && c + 1 < dstsize)
 	{
-		dst[i + j] = src[j];
-		j++;
+		dst[c] = src[d];
+		c++;
+		d++;
 	}
-	dst[i + j] = '\0';
-	return (dstlen + srclen);
+	dst[c] = '\0';
+	return (ft_strlen(dst) + ft_strlen(&src[d]));
 }

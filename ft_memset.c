@@ -6,20 +6,21 @@
 /*   By: srananun <srananun@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/26 14:34:40 by srananun          #+#    #+#             */
-/*   Updated: 2026/08/27 12:39:37 by srananun         ###   ########.fr       */
+/*   Updated: 2026/08/29 13:49:53 by srananun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	*ft_memset(void *s, int c, size_t n)
+void	*ft_memset(void *b, int c, size_t len)
 {
-	unsigned char	*p;
+	size_t	i;
 
-	p = s;
-	while (n-- > 0)
+	i = 0;
+	while (i < len)
 	{
-		*p++ = (unsigned char)c;
+		((unsigned char *)b)[i] = c;
+		i++;
 	}
-	return (s);
+	return (b);
 }
