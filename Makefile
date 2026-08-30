@@ -6,7 +6,7 @@
 #    By: srananun <srananun@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/08/27 12:23:23 by srananun          #+#    #+#              #
-#    Updated: 2026/08/29 15:02:26 by srananun         ###   ########.fr        #
+#    Updated: 2026/08/30 17:02:22 by srananun         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -27,6 +27,11 @@ SRC = ft_isalpha.c \
 	ft_memmove.c \
 	ft_strchr.c \
 	ft_strrchr.c \
+	ft_strncmp.c \
+	ft_memchr.c \
+	ft_memcmp.c \
+	ft_strnstr.c \
+	ft_atoi.c \
 
 OBJ = $(SRC:.c=.o)
 
