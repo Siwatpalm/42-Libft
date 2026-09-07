@@ -6,7 +6,7 @@
 #    By: srananun <srananun@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/08/27 12:23:23 by srananun          #+#    #+#              #
-#    Updated: 2026/09/03 15:52:44 by srananun         ###   ########.fr        #
+#    Updated: 2026/09/06 16:53:33 by srananun         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -48,6 +48,18 @@ SRC = ft_isalpha.c \
 
 OBJ = $(SRC:.c=.o)
 
+BONUS = ft_lstnew.c \
+		ft_lstadd_front.c \
+		ft_lstsize.c \
+		ft_lstlast.c \
+		ft_lstadd_back.c \
+		ft_lstdelone.c \
+		ft_lstclear.c \
+		ft_lstiter.c \
+		ft_lstmap.c
+
+BONUS_OBJ =$(BONUS:.c=.o)
+
 CC = gcc
 CFLAGS = -Wall -Wextra -Werror 
 
@@ -68,5 +80,8 @@ fclean: clean
 
 re: fclean all
 
-.PHONY: all clean fclean re
+bonus: $(OBJ) $(BONUS_OBJ)
+	ar rcs $(NAME) $(OBJ) $(BONUS_OBJ)
+
+.PHONY: all clean fclean re bonus
 #.PHONY tell it is a command not the filename
