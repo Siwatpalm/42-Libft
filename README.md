@@ -1,3 +1,6 @@
+*This project has been created as part
+of the 42 curriculum by srananun*
+
 # Libft
 
 ## 💡 Description
@@ -56,10 +59,6 @@ By building our own C library (`libft.a`), we learn how string manipulation, mem
 * **`ft_putendl_fd`** - Writes a string followed by a newline to a file descriptor.
 * **`ft_putnbr_fd`**  - Writes an integer to a file descriptor.
 
----
-
-### 2. Bonus Functions
-
 #### 🔗 Linked List
 * **`ft_lstnew`** - Creates a new list node with content.
 * **`ft_lstadd_front`** - Prepends a node to the beginning of a list.
@@ -82,7 +81,6 @@ All files are compiled using `cc` with the flags `-Wall -Wextra -Werror`.
 
 ```bash
 make        # Compiles mandatory functions into libft.a
-make bonus  # Compiles bonus functions into libft.a
 make clean  # Removes object files (.o)
 make fclean # Removes object files and libft.a
 make re     # Recompiles everything from scratch
