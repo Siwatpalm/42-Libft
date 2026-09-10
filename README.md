@@ -1,9 +1,8 @@
-*This project has been created as part
-of the 42 curriculum by srananun*
+*This project has been created as part of the 42 curriculum by srananun*
 
 # Libft
 
-## 💡 Description
+## Description
 
 **Libft** is the first project in the 42 core curriculum. The goal is to **re-code standard C library functions from scratch** without using existing library functions.
 
@@ -11,11 +10,11 @@ By building our own C library (`libft.a`), we learn how string manipulation, mem
 
 ---
 
-## 🛠️ Library
+## Library
 
-### 1. Mandatory Functions
+### Mandatory Functions
 
-#### 🔤 Character Checks & Conversions
+#### Character Checks & Conversions
 * **`ft_isalpha`**  - Checks if a character is alphabetical.
 * **`ft_isdigit`**  - Checks if a character is a digit (0-9).
 * **`ft_isalnum`**  - Checks if a character is alphanumeric.
@@ -24,7 +23,7 @@ By building our own C library (`libft.a`), we learn how string manipulation, mem
 * **`ft_toupper`**  - Converts a lowercase letter to uppercase.
 * **`ft_tolower`**  - Converts an uppercase letter to lowercase.
 
-#### 🧵 String Manipulation & Searching
+#### String Manipulation & Searching
 * **`ft_strlen`**     - Returns the length of a string.
 * **`ft_strlcpy`**    - Safely copies a string with buffer overflow protection.
 * **`ft_strlcat`**    - Safely appends a string with buffer overflow protection.
@@ -33,7 +32,7 @@ By building our own C library (`libft.a`), we learn how string manipulation, mem
 * **`ft_strncmp`**    - Compares two strings up to a specified length.
 * **`ft_strnstr`**    - Locates a substring within a limited length.
 
-#### 🧠 Memory Management
+#### Memory Management
 * **`ft_memset`**     - Fills a memory block with a specific byte value.
 * **`ft_bzero`**      - Clears a memory block by setting all bytes to 0.
 * **`ft_memcpy`**     - Copies memory from source to destination.
@@ -43,7 +42,7 @@ By building our own C library (`libft.a`), we learn how string manipulation, mem
 * **`ft_calloc`**     - Allocates memory and initializes all bytes to zero.
 * **`ft_strdup`**     - Duplicates a string using dynamically allocated memory.
 
-#### 🔄 Conversion & Non-Standard Utilities
+#### Conversion & Non-Standard Utilities
 * **`ft_atoi`**       - Converts a string to an integer.
 * **`ft_itoa`**       - Converts an integer to a string.
 * **`ft_substr`**     - Extracts a portion of a string.
@@ -53,13 +52,13 @@ By building our own C library (`libft.a`), we learn how string manipulation, mem
 * **`ft_strmapi`**    - Creates a new string by applying a function to each character.
 * **`ft_striteri`**   - Modifies a string in place by applying a function to each character.
 
-#### 📤 File Descriptor Output
+#### File Descriptor Output
 * **`ft_putchar_fd`** - Writes a single character to a file descriptor.
 * **`ft_putstr_fd`**  - Writes a string to a file descriptor.
 * **`ft_putendl_fd`** - Writes a string followed by a newline to a file descriptor.
 * **`ft_putnbr_fd`**  - Writes an integer to a file descriptor.
 
-#### 🔗 Linked List
+#### Linked List
 * **`ft_lstnew`** - Creates a new list node with content.
 * **`ft_lstadd_front`** - Prepends a node to the beginning of a list.
 * **`ft_lstsize`** - Counts the total number of nodes in a list.
@@ -72,7 +71,7 @@ By building our own C library (`libft.a`), we learn how string manipulation, mem
 
 ---
 
-## 🚀 Instructions
+## Instructions
 
 
 ### Compilation
@@ -95,12 +94,12 @@ Include the header file in your C source files:
 #include "libft.h"
 ```
 
-## 📚 Resources
+## Resources
 
 ### References & Guides
 * [Understanding memmove & Memory Overlap](https://www.youtube.com/watch?v=1eb0d9yCm2M) - Visual explanation of memory overlapping and how `memmove` differs from `memcpy`.
 * [42 Cursus Guide - ft_split](https://42-cursus.gitbook.io/guide/0-rank-00/libft/additional-functions/ft_split#commented-solution) - Guide for `ft_split` logic and memory allocation.
-* [Francinette](https://github.com/xicodomingues/francinette) - Automated test for Libft.
+* [libftTester](https://github.com/Tripouille/libftTester) - Automated test for Libft.
 
 ### AI Usage
 

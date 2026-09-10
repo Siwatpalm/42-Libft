@@ -6,7 +6,7 @@
 #    By: srananun <srananun@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/08/27 12:23:23 by srananun          #+#    #+#              #
-#    Updated: 2026/09/09 13:54:16 by srananun         ###   ########.fr        #
+#    Updated: 2026/09/10 10:57:17 by srananun         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -55,9 +55,13 @@ SRC =	ft_isalpha.c \
 		ft_lstiter.c \
 		ft_lstmap.c
 
-OBJ = $(SRC:.c=.o)
+HEADERS = libft.h
 
-CC = gcc
+%.o: %.c $(HEADERS)
+	$(CC) $(CFLAGS) -c $< -o $@
+
+OBJ = $(SRC:.c=.o)
+CC = cc
 CFLAGS = -Wall -Wextra -Werror 
 
 all: $(NAME)
