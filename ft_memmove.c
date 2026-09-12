@@ -6,11 +6,9 @@
 /*   By: srananun <srananun@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/28 13:04:35 by srananun          #+#    #+#             */
-/*   Updated: 2026/08/29 13:49:44 by srananun         ###   ########.fr       */
+/*   Updated: 2026/09/12 12:48:17 by srananun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "libft.h"
 
 #include "libft.h"
 
